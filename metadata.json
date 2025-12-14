@@ -1,0 +1,5 @@
+{
+  "name": "照騙生成器",
+  "description": "此生成器產出 必屬照騙。上傳您的照片，選擇一種藝術風格，讓 AI 將您的人像照片化身為高級時尚大片。",
+  "requestFramePermissions": []
+}
