@@ -1,3 +1,4 @@
+
 import React, { useState, useMemo } from 'react';
 import { PROMPTS } from '../constants';
 import type { PromptStyle } from '../types';
@@ -11,6 +12,7 @@ interface StyleSelectorProps {
 
 const CATEGORIES = [
   { id: 'classic', label: '經典肖像' },
+  { id: 'sticker', label: 'Line 貼圖' },
   { id: 'director', label: '大師風格' },
   { id: 'female', label: '女士專屬' },
   { id: 'male', label: '男士專屬' },

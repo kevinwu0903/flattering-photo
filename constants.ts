@@ -1,6 +1,58 @@
+
 import type { PromptStyle } from './types';
 
 export const PROMPTS: PromptStyle[] = [
+  // Sticker Styles (New Category)
+  {
+    id: 'sticker_daily',
+    label: '日常用語',
+    category: 'sticker',
+    prompt: 'Generate a cute Q-version (chibi) sticker illustration based on the uploaded person\'s face. Maintain the key features like hair color, glasses, or facial hair but simplify it into a cartoon style. The character is expressing a "Daily Life" theme (e.g., giving a thumbs up, saying OK, or drinking water). The art style should be vector-like, colorful, with bold outlines and a white border around the character, suitable for a Line sticker. White background. Expression: Happy and casual.',
+    previewImageUrl: 'https://storage.googleapis.com/aistudio-project-marketplace-assets/957e8ff32822476fb8c8b871c5521b4a/previews/style_12.png'
+  },
+  {
+    id: 'sticker_greeting',
+    label: '打招呼',
+    category: 'sticker',
+    prompt: 'Generate a cute Q-version (chibi) sticker illustration based on the uploaded person\'s face. Maintain key facial features but simplify into a cartoon style. The character is waving a hand energetically with a big smile, representing a "Hello" or "Hi" greeting. Vibrant colors, vector art style, bold outlines, white sticker border, white background. Cute and friendly vibe.',
+    previewImageUrl: 'https://storage.googleapis.com/aistudio-project-marketplace-assets/957e8ff32822476fb8c8b871c5521b4a/previews/style_13.png'
+  },
+  {
+    id: 'sticker_holiday',
+    label: '節日祝福',
+    category: 'sticker',
+    prompt: 'Generate a festive Q-version (chibi) sticker illustration based on the uploaded person. The character is holding a small gift box or confetti is falling around them. Expression is celebrating and joyful. Art style: Cute 2D vector illustration, bright colors, bold outlines, white sticker border, white background. Theme: Celebration/Holiday.',
+    previewImageUrl: 'https://storage.googleapis.com/aistudio-project-marketplace-assets/957e8ff32822476fb8c8b871c5521b4a/previews/style_14.png'
+  },
+  {
+    id: 'sticker_response',
+    label: '回應篇',
+    category: 'sticker',
+    prompt: 'Generate a funny Q-version (chibi) sticker illustration based on the uploaded person. The character is making an "OK" sign with their fingers or holding a sign that says "YES". Expression is confident and approving. Art style: Flat vector design, clean lines, white sticker border, white background. Suitable for chat responses.',
+    previewImageUrl: 'https://storage.googleapis.com/aistudio-project-marketplace-assets/957e8ff32822476fb8c8b871c5521b4a/previews/style_12.png'
+  },
+  {
+    id: 'sticker_work',
+    label: '上班族',
+    category: 'sticker',
+    prompt: 'Generate a Q-version (chibi) sticker illustration based on the uploaded person. The character looks tired, holding a coffee mug, or typing on a laptop with flames in the background (busy mode). Funny and relatable office worker vibe. Art style: Cute cartoon, expressive facial features, bold outlines, white sticker border, white background.',
+    previewImageUrl: 'https://storage.googleapis.com/aistudio-project-marketplace-assets/957e8ff32822476fb8c8b871c5521b4a/previews/style_2.png'
+  },
+  {
+    id: 'sticker_couple',
+    label: '老公老婆',
+    category: 'sticker',
+    prompt: 'Generate a romantic/cute Q-version (chibi) sticker illustration based on the uploaded person. The character is blowing a kiss with a heart floating nearby. Expression is affectionate and sweet. Art style: Soft pastel colors, cute anime style, bold outlines, white sticker border, white background. Theme: Love and Affection.',
+    previewImageUrl: 'https://storage.googleapis.com/aistudio-project-marketplace-assets/957e8ff32822476fb8c8b871c5521b4a/previews/style_6.png'
+  },
+  {
+    id: 'sticker_meme',
+    label: '迷因搞笑',
+    category: 'sticker',
+    prompt: 'Generate a funny Q-version (chibi) sticker illustration based on the uploaded person. The character has an exaggerated facial expression (like a dramatic shock, facepalm, or a smug grin). Art style: Meme-style cartoon, expressive, bold lines, white sticker border, white background. Use comic visual effects like speed lines or sweat drops.',
+    previewImageUrl: 'https://storage.googleapis.com/aistudio-project-marketplace-assets/957e8ff32822476fb8c8b871c5521b4a/previews/style_10.png'
+  },
+
   {
     id: 'style_1',
     label: '奢華性感',
